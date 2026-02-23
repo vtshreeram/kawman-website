@@ -1,0 +1,342 @@
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kawman ExAct Clone</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+body { font-family: 'Inter', sans-serif; }
+</style></head>
+<body class="antialiased text-gray-900 bg-white">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-100 py-4 px-6 md:px-12 flex items-center justify-between sticky top-0 z-50">
+        <div class="flex items-center gap-3">
+            <svg class="w-10 h-10 text-[#6a4639]" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"></circle>
+                <circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="2"></circle>
+                <circle cx="20" cy="20" r="8" stroke="currentColor" stroke-width="3"></circle>
+            </svg>
+            <div class="flex flex-col">
+                <span class="text-2xl font-semibold tracking-tight text-[#0e3a66] leading-none">Kawman ExAct</span>
+                <span class="text-xs text-gray-500 tracking-wide mt-1">Leading Innovations. Improving Performances</span>
+            </div>
+        </div>
+        
+        <div class="hidden lg:flex items-center gap-8">
+            <a href="#" class="text-base font-medium text-gray-500 hover:text-gray-900">Home</a>
+            <a href="#" class="text-base font-medium text-gray-900">About</a>
+            <div class="flex items-center gap-1 cursor-pointer text-base font-medium text-gray-500 hover:text-gray-900">
+                Products <i data-lucide="chevron-down" class="w-4 h-4" stroke-width="1.5"></i>
+            </div>
+            <div class="flex items-center gap-1 cursor-pointer text-base font-medium text-gray-500 hover:text-gray-900">
+                Science <i data-lucide="chevron-down" class="w-4 h-4" stroke-width="1.5"></i>
+            </div>
+            <a href="#" class="text-base font-medium text-gray-500 hover:text-gray-900">News &amp; Resources</a>
+            <a href="#" class="text-base font-medium text-gray-500 hover:text-gray-900">Contact</a>
+        </div>
+
+        <button class="hidden md:block bg-[#0e3a66] text-white px-6 py-2.5 rounded text-base font-medium hover:bg-[#0a2c4e] transition-colors">
+            Request Sample
+        </button>
+        
+        <button class="lg:hidden text-gray-600">
+            <i data-lucide="menu" class="w-6 h-6" stroke-width="1.5"></i>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-[600px] flex items-center justify-center">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?q=80&amp;w=2070&amp;auto=format&amp;fit=crop')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 bg-[#1e4468]/60 mix-blend-multiply"></div>
+        <div class="absolute inset-0 bg-blue-900/40"></div>
+        
+        <div class="relative z-10 text-center px-6 max-w-5xl mx-auto mt-16">
+            <h1 class="text-5xl md:text-7xl font-semibold tracking-tight text-white mb-6">
+                Six Decades of Pharmaceutical
+            </h1>
+            <p class="text-xl md:text-2xl text-white/95 font-medium max-w-3xl mx-auto">
+                From our foundation in 1962 to becoming a global leader in precision ingredient solutions
+            </p>
+        </div>
+    </section>
+
+    <!-- Science Driven Section -->
+    <section class="py-24 bg-[#f8f7f5] px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div class="relative rounded-2xl overflow-hidden aspect-square lg:aspect-auto lg:h-[600px]">
+                <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" alt="Science vial" class="w-full h-full object-cover">
+                <!-- Overlay mock for the image text -->
+                <div class="absolute inset-0 bg-gradient-to-t from-white/80 via-white/20 to-transparent flex flex-col justify-end p-10">
+                    <div class="flex items-center gap-3 bg-white/90 p-4 rounded-xl backdrop-blur-sm w-fit">
+                        <svg class="w-8 h-8 text-[#6a4639]" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"></circle>
+                            <circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="2"></circle>
+                            <circle cx="20" cy="20" r="8" stroke="currentColor" stroke-width="3"></circle>
+                        </svg>
+                        <div class="flex flex-col">
+                            <span class="text-xl font-semibold tracking-tight text-[#0e3a66] leading-none">Kawman ExAct</span>
+                            <span class="text-[10px] text-gray-600 tracking-wide mt-1">Leading Innovations. Improving Performances</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div>
+                <h2 class="text-4xl md:text-5xl font-semibold tracking-tight text-gray-900 mb-6 leading-tight">
+                    Science-Driven Ingredient<br>Innovation
+                </h2>
+                <p class="text-lg text-gray-600 mb-12 leading-relaxed">
+                    Kawman ExAct is a science-led ingredient solutions company specializing in advanced microencapsulation technologies that enhance performance, stability, and bioavailability. At Kawman ExAct, we don't just process ingredients—we refine and elevate them. Inspired by the ancient wisdom of the earthen pot, we believe true performance emerges through patience, precision, and respect for natural chemistry.
+                </p>
+                
+                <div class="grid sm:grid-cols-2 gap-10">
+                    <div>
+                        <div class="w-14 h-14 bg-[#6e4638] rounded-xl flex items-center justify-center text-white mb-6 shadow-sm">
+                            <i data-lucide="zap" class="w-7 h-7" stroke-width="1.5"></i>
+                        </div>
+                        <h3 class="text-2xl font-medium tracking-tight text-gray-900 mb-3">Our Mission</h3>
+                        <p class="text-lg text-gray-600 leading-relaxed">
+                            To develop high-performance encapsulated ingredients that enhance stability, bioavailability, and consistent functional performance across applications.
+                        </p>
+                    </div>
+                    <div>
+                        <div class="w-14 h-14 bg-[#6e4638] rounded-xl flex items-center justify-center text-white mb-6 shadow-sm">
+                            <i data-lucide="shield" class="w-7 h-7" stroke-width="1.5"></i>
+                        </div>
+                        <h3 class="text-2xl font-medium tracking-tight text-gray-900 mb-3">Our Vision</h3>
+                        <p class="text-lg text-gray-600 leading-relaxed">
+                            To develop high-performance encapsulated ingredients that enhance stability, bioavailability, and consistent functional performance across applications.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specifications Section -->
+    <section class="py-28 bg-[#573b32] px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-4">
+                Every product engineered to exact specifications
+            </h2>
+            <p class="text-xl text-white/80 mb-16">
+                Our capabilities reflect decades of scientific discipline across the full formulation lifecycle.
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-[#745246] p-10 rounded-xl">
+                    <div class="text-5xl font-semibold text-white mb-6">01</div>
+                    <h3 class="text-3xl font-medium tracking-tight text-white mb-4">Innovation</h3>
+                    <p class="text-lg text-white/80 leading-relaxed">
+                        Every ingredient is engineered with exact control over particle size, stability, and performance to meet rigorous formulation requirements.
+                    </p>
+                </div>
+                
+                <div class="bg-[#745246] p-10 rounded-xl">
+                    <div class="text-5xl font-semibold text-white mb-6">02</div>
+                    <h3 class="text-3xl font-medium tracking-tight text-white mb-4">Quality</h3>
+                    <p class="text-lg text-white/80 leading-relaxed">
+                        Uncompromising quality standards supported by GMP, ISO, and validated processes across every stage of production.
+                    </p>
+                </div>
+                
+                <div class="bg-[#745246] p-10 rounded-xl">
+                    <div class="text-5xl font-semibold text-white mb-6">03</div>
+                    <h3 class="text-3xl font-medium tracking-tight text-white mb-4">Partnership</h3>
+                    <p class="text-lg text-white/80 leading-relaxed">
+                        Collaborative relationships built on technical support, transparency, and long-term success with global customers.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Image -->
+    <div class="w-full h-[600px]">
+        <img src="https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" alt="Agriculture research" class="w-full h-full object-cover">
+    </div>
+
+    <!-- Journey Section -->
+    <section class="py-28 bg-[#fdfcfb] px-6 md:px-12">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-24">
+                <h2 class="text-5xl font-semibold tracking-tight text-gray-900 mb-4">Our Journey</h2>
+                <p class="text-xl text-gray-500">
+                    Over six decades of continuous innovation and growth in pharmaceutical excellence.
+                </p>
+            </div>
+            
+            <div class="relative">
+                <!-- Connecting Line -->
+                <div class="hidden md:block absolute top-[28px] left-0 w-full h-[1px] bg-gray-200 z-0"></div>
+                
+                <div class="grid md:grid-cols-3 gap-12 relative z-10">
+                    <!-- Node 1 -->
+                    <div class="bg-[#fdfcfb]">
+                        <div class="w-14 h-14 bg-[#6e4638] rounded-full flex items-center justify-center text-white mb-8 border-[6px] border-[#fdfcfb]">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="4"></circle>
+                            </svg>
+                        </div>
+                        <div class="text-base font-medium text-[#0e3a66] mb-2">1962 - December</div>
+                        <h3 class="text-2xl font-medium tracking-tight text-gray-900 mb-3">Foundation</h3>
+                        <p class="text-lg text-gray-600 leading-relaxed">
+                            Kawarlal Group established with a vision to advance pharmaceutical excellence.
+                        </p>
+                    </div>
+                    
+                    <!-- Node 2 -->
+                    <div class="bg-[#fdfcfb]">
+                        <div class="w-14 h-14 bg-[#6e4638] rounded-full flex items-center justify-center text-white mb-8 border-[6px] border-[#fdfcfb]">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="4"></circle>
+                            </svg>
+                        </div>
+                        <div class="text-base font-medium text-[#0e3a66] mb-2">1985 - October</div>
+                        <h3 class="text-2xl font-medium tracking-tight text-gray-900 mb-3">R&amp;D Expansion</h3>
+                        <p class="text-lg text-gray-600 leading-relaxed">
+                            Opened dedicated Research &amp; Development center for encapsulation technologies.
+                        </p>
+                    </div>
+                    
+                    <!-- Node 3 -->
+                    <div class="bg-[#fdfcfb]">
+                        <div class="w-14 h-14 bg-[#6e4638] rounded-full flex items-center justify-center text-white mb-8 border-[6px] border-[#fdfcfb]">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="4"></circle>
+                            </svg>
+                        </div>
+                        <div class="text-base font-medium text-[#0e3a66] mb-2">1998 - December</div>
+                        <h3 class="text-2xl font-medium tracking-tight text-gray-900 mb-3">Global Reach</h3>
+                        <p class="text-lg text-gray-600 leading-relaxed">
+                            Expanded operations to serve international pharmaceutical markets.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="relative bg-[#573b32]">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89409916f46?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" alt="Lab working" class="w-full h-full object-cover object-right">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#573b32] via-[#573b32]/95 to-[#573b32]/20"></div>
+        </div>
+        
+        <div class="relative z-10 py-28 px-6 md:px-12 max-w-7xl mx-auto">
+            <div class="max-w-2xl">
+                <h2 class="text-5xl md:text-6xl font-semibold tracking-tight text-white mb-6 leading-tight">
+                    Ready To Transform Your Formulations?
+                </h2>
+                <p class="text-xl text-white/90 mb-10 leading-relaxed">
+                    Partner with us to develop encapsulated solutions that enhance stability, bioavailability, and performance of your products.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="bg-white text-gray-900 px-8 py-3.5 rounded text-lg font-medium hover:bg-gray-100 transition-colors">
+                        Request Sample
+                    </button>
+                    <button class="border border-white/50 text-white px-8 py-3.5 rounded text-lg font-medium hover:bg-white/10 transition-colors">
+                        Schedule Consultation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#032c52] pt-24 pb-8 px-6 md:px-12 text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 mb-20">
+                
+                <div class="lg:col-span-4 pr-8">
+                    <div class="flex items-center gap-3 mb-6">
+                        <svg class="w-10 h-10 text-white" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"></circle>
+                            <circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="2"></circle>
+                            <circle cx="20" cy="20" r="8" stroke="currentColor" stroke-width="3"></circle>
+                        </svg>
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-semibold tracking-tight text-white leading-none">Kawman ExAct</span>
+                            <span class="text-xs text-white/70 tracking-wide mt-1">Leading Innovations. Improving Performances</span>
+                        </div>
+                    </div>
+                    <p class="text-base text-white/80 mb-8 leading-relaxed pr-4">
+                        Trusted in advanced microencapsulated, specialty ingredients for Pharma, Nutra, Cosmetic, and Food — driving science-led formulation success.
+                    </p>
+                    <div class="flex flex-col gap-4">
+                        <div class="flex items-center gap-3 text-base text-white/90">
+                            <i data-lucide="phone" class="w-5 h-5 text-white/70" stroke-width="1.5"></i>
+                            <span>Ph No: <span class="ml-2">91 44 44212345-274</span></span>
+                        </div>
+                        <div class="flex items-center gap-3 text-base text-white/90">
+                            <i data-lucide="mail" class="w-5 h-5 text-white/70" stroke-width="1.5"></i>
+                            <span>Email: <span class="ml-2">info@kawmanexact.com</span></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-2">
+                    <h4 class="text-lg font-medium mb-6">Quick Links</h4>
+                    <ul class="flex flex-col gap-4">
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">Products</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">Science</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">News &amp; Resources</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="lg:col-span-3">
+                    <h4 class="text-lg font-medium mb-6">Our Products</h4>
+                    <ul class="flex flex-col gap-4">
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">CafRelExAct</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">α KetoExAct</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">TelmiExAct</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">CarniExAct</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">NacExAct</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">VitExAct B12</a></li>
+                    </ul>
+                </div>
+                
+                <div class="lg:col-span-3">
+                    <h4 class="text-lg font-medium mb-6">Legal</h4>
+                    <ul class="flex flex-col gap-4">
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">Regulatory &amp; Quality</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">Terms of Use</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">Cookie Statement</a></li>
+                        <li><a href="#" class="text-base text-white/80 hover:text-white transition-colors">Accessibility Statement</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-base text-white/60">
+                    © Copyright 2025. All Rights Reserved by kawmanexact.com
+                </p>
+                <div class="flex items-center gap-4">
+                    <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors">
+                        <i data-lucide="twitter" class="w-4 h-4 text-white" stroke-width="1.5"></i>
+                    </a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors">
+                        <i data-lucide="facebook" class="w-4 h-4 text-white" stroke-width="1.5"></i>
+                    </a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors">
+                        <i data-lucide="linkedin" class="w-4 h-4 text-white" stroke-width="1.5"></i>
+                    </a>
+                    <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors">
+                        <i data-lucide="instagram" class="w-4 h-4 text-white" stroke-width="1.5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body></html>

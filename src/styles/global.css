@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-dark: #032c52;
+  --color-primary-main: #0e3a66;
+  --color-primary-hover: #0a2c4e;
+  --color-primary-light: #1e4468;
+
+  --color-accent-dark: #573b32;
+  --color-accent-main: #6a4639;
+  --color-accent-light: #6e4638;
+  --color-accent-lighter: #745246;
+
+  --color-surface-main: #f8f7f5;
+  --color-surface-light: #fdfcfb;
+  --color-surface-lighter: #faf9f8;
+  --color-surface-accent: #f4ebe6;
+
+  --font-inter: 'Inter', sans-serif;
+}
